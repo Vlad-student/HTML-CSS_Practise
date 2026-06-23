@@ -1,0 +1,36 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    --header-main-color: #ffffff;
+    --header-text-position: center;
+}
+
+.header {
+    background-image: url("/images/compscihero-1024x545.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 75vh;
+}
+.header h1{
+    color: var(--header-main-color);
+    text-align: var(--header-text-position);
+    padding-top: 30vh;
+}
+.header p{
+    color: var(--header-main-color);
+    text-align: var(--header-text-position);
+    padding-top: 10px;
+    font-size: 20px;
+}
+.header button{
+    text-transform: capitalize;
+    padding: 20px;
+    margin: 50px auto;
+    display: block;
+}
